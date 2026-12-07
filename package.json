@@ -1,0 +1,10 @@
+{
+  "name": "backrooms-online",
+  "version": "1.0.0",
+  "description": "Backrooms game + zero-dependency WebSocket multiplayer server",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "test": "node test/protocol_test.mjs" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
